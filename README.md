@@ -6,7 +6,7 @@ Graduate Research Assistant at [HPDSL](https://www.cs.rit.edu/~hpdsl/), advised 
 
 > What can a supercomputer’s job history tell us about how to schedule the next job?
 
-I study how scheduling decisions shape performance, resource use, and energy in high-performance and distributed systems. I analyze job logs from Argonne’s Polaris and Aurora supercomputers to characterize when jobs arrive, how long they run, and how many nodes they’re allocated. I’m interested in how those patterns can inform resource- and energy-aware scheduling, including for machine learning workloads.
+I am currently studying how scheduling decisions shape performance, resource use, and energy in high-performance and distributed systems. I analyze job logs from supercomputers to characterize when jobs arrive, how long they run, and how many nodes they’re allocated. I’m interested in how those patterns can inform resource- and energy-aware scheduling, including for machine learning workloads.
 
 ### Open source
 
